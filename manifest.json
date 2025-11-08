@@ -1,0 +1,13 @@
+{
+  "background_color": "#17007a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Menu Fit pro",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "MFP",
+  "start_url": "/",
+  "theme_color": "#000000",
+  "description": "​Menu Fit Pro: Gestão profissional de cardápios, receitas e acompanhamento fitness. Crie dietas personalizadas e monitore seu progresso com precisão e tecnologia.",
+  "id": "​com.menufitpro.app"
+}
